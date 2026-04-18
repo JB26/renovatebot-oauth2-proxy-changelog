@@ -1,0 +1,4 @@
+---
+images:
+  - name: quay.io/oauth2-proxy/oauth2-proxy
+    newTag: v7.15.1@sha256:39f08531587045a5443db43299bf8495696c99ed8d0e1fdcbe60534f7c02ce14
